@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuqiang-maimai-hetong.pages.dev/sitemap.xml
